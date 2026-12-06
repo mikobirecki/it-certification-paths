@@ -87,6 +87,7 @@ const today = todayStr();
 
 // ── 1. Validation ──────────────────────────────────────────────
 const errors: string[] = [];
+const retiringNoDate: string[] = [];
 const seenCertIds = new Set<string>();
 for (const c of catalog.certs) {
   if (seenCertIds.has(c.id)) errors.push(`Duplicate cert id: ${c.id}`);
@@ -94,7 +95,8 @@ for (const c of catalog.certs) {
   if (!vendors.has(c.vendor)) errors.push(`${c.id}: vendor "${c.vendor}" not in Vendor union`);
   if (!levels.has(c.level)) errors.push(`${c.id}: level "${c.level}" not in Level union`);
   for (const r of c.roles ?? []) if (!roles.has(r)) errors.push(`${c.id}: role "${r}" not in RoleTrack union`);
-  if (c.retiring && !c.retirementDate) errors.push(`${c.id}: retiring=true without retirementDate`);
+  // retiring without retirementDate = retired/retiring, date not published by vendor (see §2)
+  if (c.retiring && !c.retirementDate) retiringNoDate.push(c.id);
   if (c.retirementDate && !DATE_RE.test(c.retirementDate)) errors.push(`${c.id}: retirementDate "${c.retirementDate}" is not YYYY-MM-DD`);
 }
 const certIds = new Set(catalog.certs.map(c => c.id));
@@ -212,6 +214,7 @@ const report = {
   retirement: {
     retired: retired.map(c => ({ id: c.id, exam: c.exam, retirementDate: c.retirementDate })),
     retiringWithin90Days: retiringSoon.map(c => ({ id: c.id, exam: c.exam, retirementDate: c.retirementDate })),
+    retiringWithoutPublishedDate: retiringNoDate,
     equivalentGroupsWithRetired: groupsWithRetired.map(g => ({ id: g.id, title: g.title, retiredIds: g.certIds.filter(id => retiredIds.has(id)) })),
   },
   msLearnApi: {
@@ -236,6 +239,7 @@ lines.push(``);
 lines.push(`## 2. Retirement status`);
 lines.push(`- Retired (date passed): ${retired.length}${retired.length ? " — " + retired.map(c => `${c.id} (${c.retirementDate})`).join(", ") : ""}`);
 lines.push(`- Retiring within 90 days: ${retiringSoon.length}${retiringSoon.length ? " — " + retiringSoon.map(c => `${c.id} (${c.retirementDate})`).join(", ") : ""}`);
+lines.push(`- Retiring/retired, retirement date not published: ${retiringNoDate.length}${retiringNoDate.length ? " — " + retiringNoDate.join(", ") : ""}`);
 if (equivalentGroups.length) {
   lines.push(`- Equivalent groups containing retired certs: ${groupsWithRetired.length}${groupsWithRetired.length ? " — " + groupsWithRetired.map(g => `${g.id} (${g.certIds.filter(id => retiredIds.has(id)).join(", ")})`).join("; ") : ""}`);
 }

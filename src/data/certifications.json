@@ -45,15 +45,15 @@
       "levelDisplay": "Associate",
       "domain": "Development",
       "title": "AWS Certified Developer – Associate",
-      "exam": "DVA-C02",
+      "exam": "DVA-C03",
       "roles": ["DevOps", "General"],
       "url": "https://aws.amazon.com/certification/certified-developer-associate/",
-      "description": "Dev na AWS: deployment patterns, serverless, CI/CD, SDK. DVA-C03 replaces DVA-C02 on 2026-12-01 (last day for DVA-C02: 2026-11-30).",
+      "description": "Dev na AWS: deployment patterns, serverless, CI/CD, SDK. DVA-C03 replaced DVA-C02 on 2026-12-01.",
       "price": "$150 USD",
       "prerequisites": "Recommended: 1 year experience with AWS",
       "validityPeriod": "3 years",
       "officialResources": [
-        {"title": "Exam Guide", "url": "https://d1.awsstatic.com/training-and-certification/docs-dev-associate/AWS-Certified-Developer-Associate_Exam-Guide.pdf"}
+        {"title": "Exam Guide", "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html"}
       ]
     },
     {
@@ -82,15 +82,15 @@
       "levelDisplay": "Professional",
       "domain": "Architecture",
       "title": "AWS Certified Solutions Architect – Professional",
-      "exam": "SAP-C02",
+      "exam": "SAP-C03",
       "roles": ["Architect"],
       "url": "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
-      "description": "Advanced architectures, migrations, governance, multi-account. SAP-C03 replaces SAP-C02 on 2026-11-17 (last day for SAP-C02: 2026-11-16).",
+      "description": "Advanced architectures, migrations, governance, multi-account. SAP-C03 replaced SAP-C02 on 2026-11-17.",
       "price": "$300 USD",
       "prerequisites": "Recommended: SAA-C03 lub 2 years experience with AWS",
       "validityPeriod": "3 years",
       "officialResources": [
-        {"title": "Exam Guide", "url": "https://d1.awsstatic.com/training-and-certification/docs-sa-pro/AWS-Certified-Solutions-Architect-Professional_Exam-Guide.pdf"}
+        {"title": "Exam Guide", "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html"}
       ]
     },
     {
@@ -901,13 +901,13 @@
       "title": "RHCSA Rapid Track course",
       "code": "RH199",
       "roles": ["SysAdmin", "General"],
-      "url": "https://www.redhat.com/en/services/training/rh199-rhcsa-rapid-track-course",
+      "url": "https://www.redhat.com/en/services/training/rh199-red-hat-certified-system-administrator-rapid-track-course",
       "description": "Accelerated course covering RH124 + RH134 content for experienced Linux users.",
       "price": "—",
       "prerequisites": "Linux experience recommended",
       "validityPeriod": "N/A",
       "officialResources": [
-        {"title": "View Course", "url": "https://www.redhat.com/en/services/training/rh199-rhcsa-rapid-track-course"}
+        {"title": "View Course", "url": "https://www.redhat.com/en/services/training/rh199-red-hat-certified-system-administrator-rapid-track-course"}
       ]
     },
     {
@@ -921,13 +921,13 @@
       "code": "RH200",
       "exam": "EX200",
       "roles": ["SysAdmin", "General"],
-      "url": "https://www.redhat.com/en/services/training/rh200-rhcsa-rapid-track-course-exam",
+      "url": "https://www.redhat.com/en/services/training/rh200-red-hat-certified-system-administrator-rapid-track-course-exam",
       "description": "Rapid Track course + EX200 exam bundle for experienced Linux users.",
       "price": "—",
       "prerequisites": "Linux experience recommended",
       "validityPeriod": "3 years",
       "officialResources": [
-        {"title": "View Course With Exam", "url": "https://www.redhat.com/en/services/training/rh200-rhcsa-rapid-track-course-exam"}
+        {"title": "View Course With Exam", "url": "https://www.redhat.com/en/services/training/rh200-red-hat-certified-system-administrator-rapid-track-course-exam"}
       ]
     },
     {
@@ -940,13 +940,13 @@
       "title": "Red Hat Enterprise Linux Automation with Ansible",
       "code": "AU294",
       "roles": ["SysAdmin", "DevOps"],
-      "url": "https://www.redhat.com/en/services/training/rh294-red-hat-linux-automation-with-ansible",
+      "url": "https://www.redhat.com/en/services/training/au294-red-hat-linux-automation-with-ansible",
       "description": "Automate provisioning, configuration, application deployment, and orchestration with Ansible.",
       "price": "—",
       "prerequisites": "RHCSA (EX200) required",
       "validityPeriod": "N/A",
       "officialResources": [
-        {"title": "View Course", "url": "https://www.redhat.com/en/services/training/rh294-red-hat-linux-automation-with-ansible"}
+        {"title": "View Course", "url": "https://www.redhat.com/en/services/training/au294-red-hat-linux-automation-with-ansible"}
       ]
     },
     {
@@ -959,7 +959,7 @@
 "title": "Red Hat Certified Advanced System Administrator in Ansible exam",
       "exam": "EX294",
       "roles": ["SysAdmin", "DevOps"],
-      "url": "https://www.redhat.com/en/services/certification/rhce",
+      "url": "https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux",
       "description": "Performance-based exam testing system administration skills with Ansible automation on RHEL 9.",
       "price": "$450 USD",
       "prerequisites": "RHCSA (EX200) required, AU294 recommended",
@@ -998,13 +998,14 @@
       "title": "Red Hat Certified Specialist in ROSA",
       "exam": "EX229",
       "roles": ["DevOps", "Architect"],
-      "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-rosa",
-      "description": "Performance-based exam testing skills to manage Red Hat OpenShift on AWS clusters.",
+      "url": "https://www.redhat.com/en/services/training/ex229-retired-red-hat-certified-specialist-rosa",
+      "description": "Performance-based exam testing skills to manage Red Hat OpenShift on AWS clusters. Red Hat lists this exam as retired; the exact retirement date is not published.",
       "price": "$450 USD",
       "prerequisites": "EX280 recommended",
       "validityPeriod": "3 years",
+      "retiring": true,
       "officialResources": [
-        {"title": "View Exam", "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-rosa"}
+        {"title": "View Exam", "url": "https://www.redhat.com/en/services/training/ex229-retired-red-hat-certified-specialist-rosa"}
       ]
     },
     {
@@ -1093,13 +1094,13 @@
       "title": "Red Hat Certified Specialist in Ansible Network Automation",
       "exam": "EX457",
       "roles": ["DevOps", "Architect"],
-      "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-ansible-network-automation",
+      "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-in-ansible-network-automation",
       "description": "Tests skills to manage network infrastructure using Red Hat Ansible.",
       "price": "$450 USD",
       "prerequisites": "RHCE recommended",
       "validityPeriod": "3 years",
       "officialResources": [
-        {"title": "View Exam", "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-ansible-network-automation"}
+        {"title": "View Exam", "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-in-ansible-network-automation"}
       ]
     },
     {
@@ -1150,13 +1151,14 @@
       "title": "Red Hat Certified Specialist in API Management",
       "exam": "EX240",
       "roles": ["DevOps", "Architect"],
-      "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-api-management",
-      "description": "Tests ability to create and maintain APIs and API documentation using Red Hat 3scale API Management.",
+      "url": "https://www.redhat.com/en/services/training/ex240-retired-red-hat-certified-specialist-api-management-exam",
+      "description": "Tests ability to create and maintain APIs and API documentation using Red Hat 3scale API Management. Red Hat lists this exam as retired; the exact retirement date is not published.",
       "price": "$450 USD",
       "prerequisites": "API basics recommended",
       "validityPeriod": "3 years",
+      "retiring": true,
       "officialResources": [
-        {"title": "View Exam", "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-api-management"}
+        {"title": "View Exam", "url": "https://www.redhat.com/en/services/training/ex240-retired-red-hat-certified-specialist-api-management-exam"}
       ]
     },
     {
@@ -1188,13 +1190,14 @@
       "title": "Red Hat Certified Specialist in Ceph Cloud Storage",
       "exam": "EX260",
       "roles": ["SysAdmin", "Architect"],
-      "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-ceph-cloud-storage",
-      "description": "Tests ability to install, configure, and manage Red Hat Ceph Storage clusters.",
+      "url": "https://www.redhat.com/en/services/training/retired-ex260-red-hat-certified-specialist-in-ceph-cloud-storage-exam",
+      "description": "Tests ability to install, configure, and manage Red Hat Ceph Storage clusters. Red Hat lists this exam as retired; the exact retirement date is not published.",
       "price": "$450 USD",
       "prerequisites": "RHCSA recommended",
       "validityPeriod": "3 years",
+      "retiring": true,
       "officialResources": [
-        {"title": "View Exam", "url": "https://www.redhat.com/en/services/certification/red-hat-certified-specialist-ceph-cloud-storage"}
+        {"title": "View Exam", "url": "https://www.redhat.com/en/services/training/retired-ex260-red-hat-certified-specialist-in-ceph-cloud-storage-exam"}
       ]
     },
     {
@@ -1436,13 +1439,13 @@
       "title": "Red Hat AI Inference Server Technical Overview",
       "code": "AI010",
       "roles": ["Data&AI", "DevOps"],
-      "url": "https://www.redhat.com/en/services/training/ai010-red-hat-ai-inference-server-technical-overview",
+      "url": "https://www.redhat.com/en/services/training/ai010-red-hat-ai-inference-technical-overview",
       "description": "Free overview: optimize AI workloads and reduce costs with Red Hat AI Inference Server.",
       "price": "Free",
       "prerequisites": "None",
       "validityPeriod": "N/A",
       "officialResources": [
-        {"title": "View Free Course", "url": "https://www.redhat.com/en/services/training/ai010-red-hat-ai-inference-server-technical-overview"}
+        {"title": "View Free Course", "url": "https://www.redhat.com/en/services/training/ai010-red-hat-ai-inference-technical-overview"}
       ]
     },
     {
@@ -1650,13 +1653,13 @@
       "title": "Red Hat OpenShift Developer II: Building and Deploying Cloud-native Applications",
       "code": "DO288",
       "roles": ["General", "DevOps"],
-      "url": "https://www.redhat.com/en/services/training/do288-red-hat-openshift-development-ii-containerizing-applications",
+      "url": "https://www.redhat.com/en/services/training/red-hat-openshift-developer-ii-building-and-deploying-cloud-native-applications",
       "description": "Developer-focused OpenShift course exploring containerized software applications.",
       "price": "—",
       "prerequisites": "Container basics recommended",
       "validityPeriod": "N/A",
       "officialResources": [
-        {"title": "View Course", "url": "https://www.redhat.com/en/services/training/do288-red-hat-openshift-development-ii-containerizing-applications"}
+        {"title": "View Course", "url": "https://www.redhat.com/en/services/training/red-hat-openshift-developer-ii-building-and-deploying-cloud-native-applications"}
       ]
     },
     {
@@ -1689,13 +1692,13 @@
       "code": "DO289",
       "exam": "EX288",
       "roles": ["General", "DevOps"],
-      "url": "https://www.redhat.com/en/services/training/do289-red-hat-openshift-development-ii-containerizing-applications-exam",
+      "url": "https://www.redhat.com/en/services/training/red-hat-openshift-developer-ii-building-and-deploying-cloud-native-applications-with-exam",
       "description": "DO288 course + EX288 exam bundle. Teaches and validates containerized application development.",
       "price": "—",
       "prerequisites": "Container basics recommended",
       "validityPeriod": "3 years",
       "officialResources": [
-        {"title": "View Course With Exam", "url": "https://www.redhat.com/en/services/training/do289-red-hat-openshift-development-ii-containerizing-applications-exam"}
+        {"title": "View Course With Exam", "url": "https://www.redhat.com/en/services/training/red-hat-openshift-developer-ii-building-and-deploying-cloud-native-applications-with-exam"}
       ]
     },
     {
@@ -3060,8 +3063,8 @@
       "title": "HashiCorp Certified: Terraform Infrastructure Engineer Professional",
       "roles": ["DevOps", "Architect"],
       "url": "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional",
-      "description": "Exam version 002, Terraform 1.15: scalable configuration, state/backends, CI/CD, governance, modules, HCP Terraform. Launches October 2026 (IBM TechXchange).",
-      "price": "TBA",
+      "description": "Exam version 002, Terraform 1.15: scalable configuration, state/backends, CI/CD, governance, modules, HCP Terraform.",
+      "price": "$200 USD",
       "prerequisites": "Recommended: Terraform Associate + production Terraform experience",
       "validityPeriod": "2 years",
       "examLength": "90 min",
@@ -3366,6 +3369,42 @@
         {"title": "Exam page", "url": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification"},
         {"title": "Pearson VUE – Anthropic", "url": "https://www.pearsonvue.com/us/en/anthropic.html"}
       ]
+    },
+    {
+      "id": "anth-ccdv-p",
+      "vendor": "Anthropic",
+      "level": "Professional-Expert",
+      "levelDisplay": "Professional",
+      "domain": "Developer",
+      "title": "Claude Certified Developer – Professional",
+      "exam": "CCDV-P",
+      "roles": ["Data&AI", "DevOps"],
+      "url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+      "description": "Advanced development of production Claude solutions with the Claude API, Agent SDK, Claude Code and MCP. Listed on Pearson VUE (December 2026); price not yet published.",
+      "price": "TBA",
+      "prerequisites": "Available only to Claude Partner Network members; recommended: CCDV-F",
+      "examFormat": "Proctored exam (Pearson VUE, test center or OnVUE)",
+      "officialResources": [
+        {"title": "Exam page", "url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification"},
+        {"title": "Pearson VUE – Anthropic", "url": "https://www.pearsonvue.com/us/en/anthropic.html"}
+      ]
+    },
+    {
+      "id": "gh-700",
+      "vendor": "GitHub",
+      "level": "Associate",
+      "levelDisplay": "Certified",
+      "domain": "Agentic AI",
+      "title": "GitHub Certified: Agentic AI Business Professional (beta)",
+      "exam": "GH-700",
+      "roles": ["General"],
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-professional/",
+      "description": "For business roles (PM, program manager, business analyst): use GitHub and GitHub Copilot to design agentic workflows and automations with human-in-the-loop, without deep coding. Beta exam: scores released ~8 weeks after the beta ends.",
+      "scoreToPass": 700,
+      "prerequisites": "Recommended: experience with generative AI; GitHub familiarity helpful",
+      "officialResources": [
+        {"title": "Certification Page", "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-professional/"}
+      ]
     }
   ],
   "links": [
@@ -3552,6 +3591,8 @@
     { "id": "l-rh-ex248-rhca-cna", "sourceId": "rh-ex248", "targetId": "rh-rhca-cna", "type": "recommended" },
     { "id": "l-rh-ex328-rhca-cna", "sourceId": "rh-ex328", "targetId": "rh-rhca-cna", "type": "recommended" },
     { "id": "l-rh-ex378-rhca-cna", "sourceId": "rh-ex378", "targetId": "rh-rhca-cna", "type": "recommended" },
-    { "id": "l-rh-ex183-rhca-cna", "sourceId": "rh-ex183", "targetId": "rh-rhca-cna", "type": "recommended" }
+    { "id": "l-rh-ex183-rhca-cna", "sourceId": "rh-ex183", "targetId": "rh-rhca-cna", "type": "recommended" },
+    { "id": "l-anth-ccdvf-ccdvp", "sourceId": "anth-ccdv-f", "targetId": "anth-ccdv-p", "type": "recommended" },
+    { "id": "l-gh-900-700", "sourceId": "gh-900", "targetId": "gh-700", "type": "recommended" }
   ]
 }

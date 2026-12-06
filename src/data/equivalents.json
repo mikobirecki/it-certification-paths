@@ -11,7 +11,7 @@
   { "id": "data-engineer", "title": "Data engineer", "description": "Data ingestion, transformation, pipelines and analytics platforms.", "certIds": ["aws-dea-c01", "ms-dp700", "gcp-pde"] },
   { "id": "database", "title": "Database administrator / engineer", "description": "Managed relational and NoSQL databases: design, migration, operations.", "certIds": ["aws-dbs-c01", "ms-dp300", "gcp-pdbe"] },
   { "id": "ml-engineer", "title": "Machine learning engineer", "description": "Training, deploying and operating ML and generative AI models.", "certIds": ["aws-mla-c01", "ms-ai300", "gcp-pmle"] },
-  { "id": "genai-developer", "title": "Generative AI / agent developer", "description": "Building applications and agents on foundation models: RAG, tools, evaluation.", "certIds": ["aws-gai-c01", "ms-ai103", "anth-ccdv-f"] },
+  { "id": "genai-developer", "title": "Generative AI / agent developer", "description": "Building applications and agents on foundation models: RAG, tools, evaluation.", "certIds": ["aws-gai-c01", "ms-ai103", "anth-ccdv-f", "anth-ccdv-p"] },
   { "id": "agentic-architect", "title": "Agentic AI architect", "description": "Designing production multi-agent systems, governance and evaluation.", "certIds": ["ms-ai500", "gcp-paa", "anth-ccar-p"] },
   { "id": "kubernetes-admin", "title": "Kubernetes / container platform administrator", "description": "Installing, operating and troubleshooting Kubernetes-based platforms.", "certIds": ["k8s-cka", "rh-ex280"] }
 ]
