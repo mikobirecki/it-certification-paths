@@ -58,7 +58,7 @@ Scope: technical IT certs that fit the existing tracks. Skip MOS, Dynamics-only 
 
 Write a short change list grouped by vendor (edit / new / retiring / retired / skipped) with the official source URL per item, and show it to the user before editing. Then apply:
 
-- **Retiring / retired**: set `retiring: true` + `retirementDate: "YYYY-MM-DD"` (last day the exam can be taken). Never delete retired certs — the UI derives the "Retired" badge from a past `retirementDate` (`src/utils/retirement.ts`) and the quiz skips them.
+- **Retiring / retired**: set `retiring: true` + `retirementDate: "YYYY-MM-DD"` (last day the exam can be taken). If the vendor marks a cert retired but publishes no date, set only `retiring: true` and say so in `description` (the check lists these separately). Never delete retired certs — the UI derives the "Retired" badge from a past `retirementDate` (`src/utils/retirement.ts`) and the quiz skips them.
 - **Exam version change** (e.g. SAP-C02 → SAP-C03): keep the cert; update `exam` once the new version is live, and before that append the transition dates to `description`.
 - **Renames / new slugs**: update `title`, `url` and matching `officialResources` URLs.
 - **New certs**: append to `certs` with valid `roles`, `level`, vendor-consistent `domain`/`levelDisplay`, price, validity, prerequisites, `officialResources`; mark betas with "(beta)" in the title. Add `required`/`recommended` links in `links` for real prerequisites and natural next steps.
